@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "title": "Shopping List",
+    "content": "Buy milk, eggs, bread, and butter"
+  },
+  {
+    "id": 2,
+    "title": "Api",
+    "content": "This is a test note , I am practicing APIs"
+  }
+]

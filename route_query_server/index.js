@@ -9,7 +9,7 @@ app.get('/', (req, res) => {
 });
 
 
-app.get('./products',(req,res)=>{
+app.get('/products', (req, res) => {
 
      const students = [
         {id:1 , name: 'shreya' , city: 'ujjain'},
@@ -22,9 +22,8 @@ app.get('./products',(req,res)=>{
 
 
 
-app.get('./about',(req,res)=>{
-
-    req.send('this is about page');
+app.get('/about', (req, res) => {
+    res.send('this is about page');
 })
 
 app.listen(port, () => {
